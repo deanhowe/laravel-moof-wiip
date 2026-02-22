@@ -230,10 +230,6 @@
             "type": "composer",
             "url": "https://satis.spatie.be"
         },
-        "wink": {
-            "type": "vcs",
-            "url": "https://github.com/deanhowe/wink.git"
-        },
         "moof": {
             "type": "vcs",
             "url": "https://github.com/deanhowe/laravel-moof-wiip"

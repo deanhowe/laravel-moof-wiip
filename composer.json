@@ -1,6 +1,6 @@
 {
     "name": "moof/wiip",
-    "description": "Moof MOOF \ud83d\udc04 (Massively OTT Opinionated F\u00e5m\u2211w\u2211rk\u0290) enhancer for Laravel \ud83d\udc2e. WiiP (Work in iternal Progress)",
+    "description": "An opinionated Laravel starter package for multi-domain and multi-tenant applications.",
     "version": "0.0.73",
     "type": "library",
     "keywords": [
@@ -231,14 +231,6 @@
             "type": "composer",
             "url": "https://satis.spatie.be"
         },
-        "moof": {
-            "type": "vcs",
-            "url": "https://github.com/deanhowe/laravel-moof-wiip"
-        },
-        "moof-laravel-multidomain": {
-            "type": "vcs",
-            "url": "https://github.com/deanhowe/moof-moof"
-        },
         "moof-laravel-block-bots": {
             "type": "vcs",
             "url": "https://github.com/deanhowe/moof-laravel-block-bots"
@@ -250,10 +242,6 @@
         "moof-laravel-pulse-packages": {
             "type": "vcs",
             "url": "https://github.com/deanhowe/moof-laravel-pulse-packages.git"
-        },
-        "github": {
-            "type": "vcs",
-            "url": "https://github.com/deanhowe/laravel-moof.git"
         }
     }
 }

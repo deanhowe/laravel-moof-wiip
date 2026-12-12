@@ -83,6 +83,13 @@ List the configured domains and their storage and environment file paths.
 php artisan x-moof:domain-list
 ```
 
+## Optional weather lookup
+
+If your application uses the [`moofUser()` helper](src/Moof/helpers.php)
+with its own user and weather models, set `app.weather_location` alongside
+`app.weather_api_key` in Laravel's configuration. The helper skips the
+lookup without a location or the user's consent to WeatherAPI.
+
 ## Local diagnostics
 
 WiiP merges [config/moof.php](config/moof.php) into Laravel's configuration.

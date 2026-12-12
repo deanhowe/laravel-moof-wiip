@@ -37,8 +37,6 @@ class DomainConsoleServiceProvider extends ServiceProvider
             (bool) config('moof.diagnostics.disable_legacy_ray', false),
         );
 
-        // $this->app->alias('artisan', \DeanHowe\Laravel\Moof\Console\Application::class);
-
         $this->callAfterResolving(Factory::class, function (Factory $factory, Container $container) {
             $config = $container->make('config')->get('blade-mooficons', []);
 

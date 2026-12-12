@@ -29,9 +29,6 @@ class MoofMoofDeveloperCommand extends GeneratorCommand implements PromptsForMis
 
     /**
      * The name and signature of the console command.
-     * This commands would benefit from an easier way to have language support for the prompts.
-     *
-
      *
      * @var string
      */
@@ -66,25 +63,10 @@ class MoofMoofDeveloperCommand extends GeneratorCommand implements PromptsForMis
 
         $yaml = Yaml::dump($gitHubDetails->toArray(), 2, 4, Yaml::DUMP_MULTI_LINE_LITERAL_BLOCK);
 
-        // dump(__DIR__);
-        // dump(app_path());
-        // $this->files->exists();
-
-        // ray($gitHubRawDetails, $gitHubDetails)->red();
-
-        //        $response = Http::withHeaders([
-        // //            'Authorization' => 'token your-github-token',  // Optional
-        // //            'User-Agent' => 'Your-App',  // GitHub requires a user agent
-
-
         ray($gitHubRawDetails)->orange();
         ray($yaml)->orange();
 
         $repos = $this->downloadGithubRepo($username);
-
-        // Assume we have the repos
-
-        
     }
 
     protected function promptForMissingArgumentsUsing(): array
@@ -92,7 +74,7 @@ class MoofMoofDeveloperCommand extends GeneratorCommand implements PromptsForMis
 
         return [
             'github_username' => fn () => text(
-                label: 'Are you happy to join the limited beta program?',
+                label: 'Which GitHub username should be used?',
                 required: true,
             ),
         ];

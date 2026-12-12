@@ -52,8 +52,6 @@ if (!function_exists('moofUser')) {
 
         $user->save();
 
-        // ray($user);
-
         $location = config('app.weather_location');
         if (is_string($location) && trim($location) !== ''
             && in_array('weatherapi.com', $user->consented_to['sites'] ?? [], true)) {

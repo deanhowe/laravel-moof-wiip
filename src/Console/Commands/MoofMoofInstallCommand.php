@@ -73,9 +73,7 @@ final class MoofMoofInstallCommand extends GeneratorCommand implements PromptsFo
     public function handle(): void
     {
 
-        $this->error('Could not read composer.json');
-        // $this->files->isFile();
-        dump(__DIR__);
+        $this->error('The interactive installer is unavailable. See the README for setup instructions.');
 
         return;
 
@@ -395,7 +393,7 @@ final class MoofMoofInstallCommand extends GeneratorCommand implements PromptsFo
 
             'full_name' => fn () => text(
                 label: 'What is the developer/admin name to use during set-up?',
-                placeholder: 'Alex Smith',
+                placeholder: 'Your full name',
                 default: env('SENIOR_DEV_NAME', ''),
                 validate: fn ($value) => $this->validateFullname($value),
                 hint: 'e.g. Alex Smith'
